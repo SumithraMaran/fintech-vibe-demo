@@ -1,0 +1,20 @@
+[
+  { "date": "2025-06-02", "amount": 14.25, "merchant": "Starbucks", "category": "Dining" },
+  { "date": "2025-06-03", "amount": 62.10, "merchant": "Kroger", "category": "Groceries" },
+  { "date": "2025-06-04", "amount": 23.49, "merchant": "Uber", "category": "Transport" },
+  { "date": "2025-06-06", "amount": 118.00, "merchant": "Target", "category": "Shopping" },
+  { "date": "2025-06-09", "amount": 38.90, "merchant": "Chipotle", "category": "Dining" },
+  { "date": "2025-07-01", "amount": 78.34, "merchant": "Kroger", "category": "Groceries" },
+  { "date": "2025-07-05", "amount": 19.10, "merchant": "Starbucks", "category": "Dining" },
+  { "date": "2025-07-08", "amount": 45.00, "merchant": "Lyft", "category": "Transport" },
+  { "date": "2025-07-12", "amount": 220.00, "merchant": "Best Buy", "category": "Shopping" },
+  { "date": "2025-07-20", "amount": 12.00, "merchant": "McDonald's", "category": "Dining" },
+  { "date": "2025-08-01", "amount": 85.00, "merchant": "Whole Foods", "category": "Groceries" },
+  { "date": "2025-08-03", "amount": 17.75, "merchant": "Starbucks", "category": "Dining" },
+  { "date": "2025-08-08", "amount": 29.90, "merchant": "MARTA", "category": "Transport" },
+  { "date": "2025-08-10", "amount": 140.00, "merchant": "Amazon", "category": "Shopping" },
+  { "date": "2025-08-15", "amount": 55.40, "merchant": "Kroger", "category": "Groceries" },
+  { "date": "2025-08-18", "amount": 24.60, "merchant": "Chipotle", "category": "Dining" },
+  { "date": "2025-08-21", "amount": 999.99, "merchant": "Lyft", "category": "Transport" },
+  { "date": "2025-08-25", "amount": 199.00, "merchant": "Apple", "category": "Shopping" }
+]
